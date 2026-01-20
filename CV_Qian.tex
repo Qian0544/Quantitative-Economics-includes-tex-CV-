@@ -1,0 +1,264 @@
+% !TeX spellcheck = en_GB
+% !TeX program = pdflatex
+%
+% LuxSleek-CV 1.1 LaTeX template
+% Modified for better readability and spacing
+%
+% Changes:
+% - Changed font from FiraSans to Helvetica for better readability
+% - Removed excessive letter-spacing (letterspace=30)
+% - Increased paragraph spacing
+% - Added circular profile picture support
+% - Cleaned up duplicate code
+
+\documentclass[14pt, a4paper]{article} 
+
+\usepackage[T1]{fontenc}     % We are using pdfLaTeX,
+\usepackage[utf8]{inputenc}  % hence this preparation
+\usepackage[british]{babel}  
+\usepackage[left = 0mm, right = 0mm, top = 0mm, bottom = 0mm]{geometry}
+\usepackage[stretch = 15, shrink = 15]{microtype}  % Reduced letter-spacing for readability
+\usepackage{graphicx}        % To insert pictures
+\usepackage{xcolor}          % To add colour to the document
+\usepackage{marvosym}        % Provides icons for the contact details
+
+\usepackage{enumitem}        % To redefine spacing in lists
+\setlist{parsep = 0pt, topsep = 0pt, partopsep = 2pt, itemsep = 4pt, leftmargin = 6mm}
+
+\usepackage{times}          % Changed from FiraSans to Helvetica
+\usepackage{tikz}            % For circular picture
+\renewcommand{\familydefault}{\rmdefault} 
+
+\definecolor{cvblue}{HTML}{304263}
+
+%%%%%%% USER COMMAND DEFINITIONS %%%%%%%%%%%%%%%%%%%%%%%%%%%
+% These are the real workhorses of this template
+\newcommand{\dates}[1]{\hfill\mbox{\fontsize{10}{12}\selectfont{#1}}} % Increased from small
+\newcommand{\is}{\par\vskip.5ex plus .4ex} % Item spacing
+\newcommand{\smaller}[1]{{\fontsize{11.5}{16}\selectfont$\bullet$\ #1}} % Increased line height to 16
+\newcommand{\headleft}[1]{\vspace*{3ex}\fontsize{12}{14}\selectfont\textsc{\textbf{#1}}\par%
+    \vspace*{-1.5ex}\hrulefill\par\vspace*{0.7ex}}
+\newcommand{\headright}[1]{\vspace*{2.5ex}\fontsize{16}{18}\selectfont\textsc{\textbf{\color{cvblue}#1}}\par%
+     \vspace*{-2ex}{\color{cvblue}\hrulefill}\par}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\usepackage[colorlinks = true, urlcolor = cvblue, linkcolor = cvblue]{hyperref}
+
+
+\begin{document}
+
+% Style definitions -- killing the unnecessary space and adding the skips explicitly
+\setlength{\topskip}{0pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\setlength{\fboxsep}{0pt}
+\pagestyle{empty}
+\raggedbottom
+
+\begin{minipage}[t]{0.33\textwidth} %% Left column -- outer definition
+%  Left column -- top dark rectangle
+\colorbox{cvblue}{\begin{minipage}[t][5mm][t]{\textwidth}\null\hfill\null\end{minipage}}
+
+\vspace{-.2ex} % Eliminates the small gap
+\colorbox{cvblue!90}{\color{white}  %% LEFT BOX
+\kern0.09\textwidth\relax% Left margin provided explicitly
+\begin{minipage}[t][293mm][t]{0.82\textwidth}
+\raggedright
+\vspace*{2.5ex}
+
+\fontsize{20}{22}\selectfont Qian \textbf{\textsc{Zhao}}
+
+\fontsize{10}{12}\selectfont % Set base font size for left column
+
+% Circular picture
+\null\hfill
+\begin{tikzpicture}
+  \clip (0,0) circle (2.5cm);
+  \node[anchor=center] at (0,0) {\includegraphics[width=5cm]{IMG_0067.jpg}};
+\end{tikzpicture}
+\hfill\null
+
+\vspace*{2ex} % Extra space after the picture
+
+\headleft{About Me}
+
+Innovative and passionate data engineer with a strong foundation in full-stack web development and data analysis. 
+
+\Mundus\ \href{https://qianzhao.no/}{\color{white}click to visit my website} \\[0.8ex]
+\Mundus\ \href{https://github.com/Qian0544}{\color{white}github.com/Qian0544} \\[0.8ex]
+\vspace*{3ex} % Added extra space before contact details
+\headleft{Contact details}
+\MVAt\ {\fontsize{11}{13}\selectfont qzhao0544@gmail.com} \\[0.8ex]
+\Mobilefone\ +47\,939\,953\,84 \\[0.8ex]
+\Letter\ Oslo, Norway
+
+\vspace*{4ex} % Added extra space between sections
+
+\headleft{Skills}
+\begin{itemize}[itemsep=3pt]
+\item Python, C\#, C, JavaScript
+\item Next.js, Django, Flask, .NET
+\item React, Blazor, HTML/CSS
+\item SQL Server, MySQL, PostgreSQL
+\item Machine Learning, Data Analysis
+\item Git, API Development
+\end{itemize} 
+
+\vspace*{4ex} % Added extra space between sections
+
+\headleft{Languages}
+\begin{itemize}[itemsep=3pt]
+
+\item Norwegian: B2
+\item English: Fluent
+\item Chinese: Native
+\item Japanese: Intermediate
+\end{itemize}
+
+\end{minipage}%
+\kern0.09\textwidth\relax%%Right margin provided explicitly to stretch the colourbox
+}
+\end{minipage}% Right column
+\hskip2.5em% Left margin for the white area
+\begin{minipage}[t]{0.56\textwidth}
+\setlength{\parskip}{2.5ex}% Keep paragraph spacing
+
+\fontsize{12}{16}\selectfont % Increased line height from 15 to 16
+
+\vspace{2ex}
+
+\headright{Experience}
+
+\fontsize{13}{17}\selectfont\textbf{\color{cvblue}Teaching Assistant} at \textit{\textbf{\color{cvblue}BI Norwegian Business School.}}\hspace{5cm} Norway \dates{Jan 2024--pres.}\\
+\fontsize{11.5}{16}\selectfont
+\smaller{Guided \textbf{150+ students} in \textbf{Python} and \textbf{web development}, graded \textbf{200+ assignments}, conducted \textbf{20+ lab sessions}}
+
+\vspace{1.5ex}
+\fontsize{13}{17}\selectfont\textbf{\color{cvblue}Project Coordinator} at \textit{\textbf{\color{cvblue}Sinopec}} -- AGCC Gas Processing Project Russia \dates{Aug 2019--June 2023}\\
+\fontsize{11.5}{16}\selectfont
+\smaller{Managed documentation for one of the world's largest gas processing projects serving \textbf{10+ international vendors}}
+
+\smaller{Coordinated logistics across \textbf{5+ countries} during pandemic, ensuring \textbf{95\% on-time delivery rate}}
+
+\headright{Projects}
+\fontsize{12.5}{16.5}\selectfont\href{https://eurodormswap.com/}{\textbf{European Student Dorm-Swapping Platform}} \textit{// Django - PostgreSQL - JavaScript} \\
+\fontsize{11.5}{16}\selectfont
+\smaller{Built platform connecting \textbf{500+ students} across Europe with secure messaging and matching algorithm}
+
+\vspace{1.5ex}
+\fontsize{12.5}{16.5}\selectfont\href{https://qianzhao.no/}{\textbf{Personal Portfolio Website}} \textit{// Next.js - React - Netlify} \\
+\fontsize{11.5}{16}\selectfont
+\smaller{Responsive portfolio with contact form via \textbf{Resend API}, showcasing \textbf{6+ projects}}
+
+\vspace{1.5ex}
+\fontsize{12.5}{16.5}\selectfont\href{https://github.com/Qian0544/PersonalFinanceTrack}{\textbf{Finance Tracking Application}} \textit{// Blazor - .NET - C\#} \\
+\fontsize{11.5}{16}\selectfont
+\smaller{Smart finance app with budget tracking, expense categorization across \textbf{10+ categories}, real-time visualization}
+
+\vspace{1.5ex}
+\fontsize{12.5}{16.5}\selectfont\href{https://www.dagligrenholdnittedal.no/}{\textbf{Daglig Rengjøring Website}} \textit{// Python - Django - Railway} \\
+\fontsize{11.5}{16}\selectfont
+\smaller{Professional cleaning company website with booking system and responsive design}
+
+\headright{Education}
+
+\fontsize{13}{17}\selectfont\textbf{\color{cvblue}Exchange Program}\dates{July 2025--Dec 2025} \\
+\fontsize{12}{16}\selectfont\textit{\textbf{\color{cvblue}University of Technology Sydney.}} \\
+\fontsize{11.5}{16}\selectfont
+\smaller{GPA: A | Interactive Media, .NET, C Programming, Image Processing}
+
+\vspace{1.5ex}
+\fontsize{13}{17}\selectfont\textbf{\color{cvblue}Bachelor of Data Science.}\dates{Aug 2023--June 2026} \\
+\fontsize{12}{16}\selectfont\textit{\textbf{\color{cvblue}BI Norwegian Business School.}} \\
+\fontsize{11.5}{16}\selectfont
+\smaller{GPA: A | \textbf{Machine Learning}, Web Development, Databases, Statistics with Programming}
+
+\vspace{1.5ex}
+\fontsize{13}{17}\selectfont\textbf{\color{cvblue}Bachelor of English.}\dates{Aug 2015--June 2019} \\
+\fontsize{12}{16}\selectfont\textit{Sichuan University of Science and Engineering .} \\
+
+
+
+\end{minipage}
+
+\newpage
+
+% Set proper margins for page 2
+\newgeometry{left=25mm, right=25mm, top=20mm, bottom=20mm}
+
+\fontsize{10}{12}\selectfont  % Match the font size from page 1
+
+\vspace{2ex}
+
+\hypertarget{references}{}
+
+\begin{center}
+{\fontsize{16}{18}\selectfont\color{cvblue}\textsc{Professional References}}
+\end{center}
+
+\vspace{1ex}
+\noindent{\color{cvblue}\hrulefill}
+\vspace{3ex}
+
+\setlength{\parskip}{1.5ex}
+
+% Reference 1
+\noindent\textbf{Professor Emil Aas Stoltenberg}\\
+Assistant Professor, BI Norwegian Business School\\
+Department of Data Science\\
+Phone: +47 970 93 916\\
+Email: \href{mailto:emil.a.stoltenberg@bi.no}{emil.a.stoltenberg@bi.no}\\
+\textbf{Note:} \textit{Emil was my Statistics professor during my second semester at BI. I subsequently served as his teaching assistant for the same course, after which he provided a strong recommendation letter highlighting my performance.}
+
+\vspace{1ex}
+
+
+\noindent\textit{``During my four years as an assistant professor at BI Norwegian Business School in Oslo, I have lectured hundreds of students, both on the bachelor's and the master's level. Qian Zhao belongs to the top one percent of students I have encountered during these five years.''}
+
+\vspace{3ex}
+\noindent{\color{cvblue!30}\hrulefill}
+\vspace{2ex}
+
+
+% Reference 2
+\noindent\textbf{Professor Weiting Yang}\\
+Professor, BI Norwegian Business School\\
+Department of Data Science\\
+Phone: Available upon request\\
+Email: \href{mailto:wei-ting.yang@bi.no}{wei-ting.yang@bi.no}\\
+\textbf{Note:} \textit{I worked as a teaching assistant under Weiting's supervision for the Programming course at BI. Following this collaboration, she wrote a recommendation letter recognizing my adaptability, responsibility, and strong team collaboration skills.}
+
+\vspace{1ex}
+
+\noindent\textit{``During our collaboration, Qian has shown her adaptability and responsibility. On several occasions, when urgent situations required her assistance—such as stepping in to support another group—she responded promptly and offered timely help. Because of her reliability and willingness to provide help, I believe that she will work well in a team.''}
+
+\vspace{3ex}
+\noindent{\color{cvblue!30}\hrulefill}
+\vspace{2ex}
+
+% Reference 3
+\noindent\textbf{Rui Wang}\\
+Design Schedule Planning Engineer\\
+Ningbo, China\\
+Phone: +86 188 8202 2927\\
+Email: \href{mailto:734243842@qq.com}{734243842@qq.com}\\
+\textbf{Note:} \textit{Rui was my colleague when I was working as a project coordinator in the AGCC project in Russia}
+
+
+
+\vspace{3ex}
+\noindent{\color{cvblue!30}\hrulefill}
+\vspace{2ex}
+
+
+
+
+\vspace{5ex}
+
+\begin{center}
+\fontsize{9}{11}\selectfont
+\textit{Full recommendation letters and additional references available upon request}
+\end{center}
+
+\restoregeometry  % Restore original margins if needed
+\end{document}
