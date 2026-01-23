@@ -1,0 +1,271 @@
+% !TeX spellcheck = en_GB
+% !TeX program = pdflatex
+%
+% LuxSleek-CV 1.1 LaTeX template
+% Modified for better readability and spacing
+%
+% Changes:
+% - Changed font from FiraSans to Helvetica for better readability
+% - Removed excessive letter-spacing (letterspace=30)
+% - Increased paragraph spacing
+% - Added circular profile picture support
+% - Cleaned up duplicate code
+
+\documentclass[14pt, a4paper]{article} 
+
+\usepackage[T1]{fontenc}     % We are using pdfLaTeX,
+\usepackage[utf8]{inputenc}  % hence this preparation
+\usepackage[british]{babel}  
+\usepackage[left = 0mm, right = 0mm, top = 0mm, bottom = 0mm]{geometry}
+\usepackage[stretch = 15, shrink = 15]{microtype}  % Reduced letter-spacing for readability
+\usepackage{graphicx}        % To insert pictures
+\usepackage{xcolor}          % To add colour to the document
+\usepackage{marvosym}        % Provides icons for the contact details
+
+\usepackage{enumitem}        % To redefine spacing in lists
+\setlist{parsep = 0pt, topsep = 0pt, partopsep = 2pt, itemsep = 4pt, leftmargin = 6mm}
+
+\usepackage{times}          % Changed from FiraSans to Helvetica
+\usepackage{tikz}            % For circular picture
+\renewcommand{\familydefault}{\rmdefault} 
+
+\definecolor{cvblue}{HTML}{304263}
+
+%%%%%%% USER COMMAND DEFINITIONS %%%%%%%%%%%%%%%%%%%%%%%%%%%
+% These are the real workhorses of this template
+\newcommand{\dates}[1]{\hfill\mbox{\fontsize{10}{12}\selectfont{#1}}} % Increased from small
+\newcommand{\is}{\par\vskip.5ex plus .4ex} % Item spacing
+\newcommand{\smaller}[1]{{\fontsize{11.5}{16}\selectfont$\bullet$\ #1}} % Increased line height to 16
+\newcommand{\headleft}[1]{\vspace*{3ex}\fontsize{12}{14}\selectfont\textsc{\textbf{#1}}\par%
+    \vspace*{-1.5ex}\hrulefill\par\vspace*{0.7ex}}
+\newcommand{\headright}[1]{\vspace*{2.5ex}\fontsize{16}{18}\selectfont\textsc{\textbf{\color{cvblue}#1}}\par%
+     \vspace*{-2ex}{\color{cvblue}\hrulefill}\par}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\usepackage[colorlinks = true, urlcolor = cvblue, linkcolor = cvblue]{hyperref}
+
+
+\begin{document}
+
+% Style definitions -- killing the unnecessary space and adding the skips explicitly
+\setlength{\topskip}{0pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\setlength{\fboxsep}{0pt}
+\pagestyle{empty}
+\raggedbottom
+
+\begin{minipage}[t]{0.33\textwidth} %% Left column -- outer definition
+%  Left column -- top dark rectangle
+\colorbox{cvblue}{\begin{minipage}[t][5mm][t]{\textwidth}\null\hfill\null\end{minipage}}
+
+\vspace{-.2ex} % Eliminates the small gap
+\colorbox{cvblue!90}{\color{white}  %% LEFT BOX
+\kern0.09\textwidth\relax% Left margin provided explicitly
+\begin{minipage}[t][293mm][t]{0.82\textwidth}
+\raggedright
+\vspace*{2.5ex}
+
+\fontsize{20}{22}\selectfont Qian \textbf{\textsc{Zhao}}
+
+\fontsize{10}{12}\selectfont % Set base font size for left column
+
+% Circular picture
+\null\hfill
+\begin{tikzpicture}
+  \clip (0,0) circle (2.5cm);
+  \node[anchor=center] at (0,0) {\includegraphics[width=5cm]{IMG_0067.jpg}};
+\end{tikzpicture}
+\hfill\null
+
+\vspace*{2ex} % Extra space after the picture
+
+\headleft{Om meg}
+
+Innovativ og engasjert utvikler med solid kompetanse innen fullstack webutvikling og dataanalyse. 
+
+\Mundus\ \href{https://qianzhao.no/}{\color{white}klikk for å besøke nettside} \\[0.8ex]
+\Mundus\ \href{https://github.com/Qian0544}{\color{white}github.com/Qian0544} \\[0.8ex]
+\vspace*{3ex} % Added extra space before contact details
+\headleft{Kontaktinformasjon}
+\MVAt\ {\fontsize{11}{13}\selectfont qzhao0544@gmail.com} \\[0.8ex]
+\Mobilefone\ +47\,939\,953\,84 \\[0.8ex]
+\Letter\ Oslo, Norge
+
+\vspace*{4ex} % Added extra space between sections
+
+\headleft{Ferdigheter}
+\begin{itemize}[itemsep=3pt]
+\item Python, C\#, C, JavaScript
+\item Next.js, Django, Flask, .NET
+\item React, Blazor, HTML/CSS
+\item SQL Server, MySQL, PostgreSQL
+\item Maskinlæring, Dataanalyse
+\item Git, API-utvikling
+\end{itemize} 
+
+\vspace*{4ex} % Added extra space between sections
+
+\headleft{Språk}
+\begin{itemize}[itemsep=3pt]
+
+\item Norsk: B2
+\item Engelsk: Flytende
+\item Kinesisk: Morsmål
+\item Japansk: Middels
+\end{itemize}
+
+\end{minipage}%
+\kern0.09\textwidth\relax%%Right margin provided explicitly to stretch the colourbox
+}
+\end{minipage}% Right column
+\hskip2.5em% Left margin for the white area
+\begin{minipage}[t]{0.56\textwidth}
+\setlength{\parskip}{2.5ex}% Keep paragraph spacing
+
+\fontsize{12}{16}\selectfont % Increased line height from 15 to 16
+
+\vspace{2ex}
+
+\headright{Erfaring}
+
+\fontsize{13}{17}\selectfont\textbf{Læringsassistent} ved \textit{\textbf{BI Handelshøyskolen.}}\\
+Norge \dates{Jan 2024--nå}\\
+\fontsize{11.5}{16}\selectfont
+\smaller{Veiledet \textbf{\color{cvblue}200+ studenter} i \textbf{\color{cvblue}Python, Databaser} og \textbf{\color{cvblue}Webutvikling}}
+
+\smaller{Gjennomførte \textbf{\color{cvblue}20+ labøkter}, mottok \textbf{\color{cvblue}2 anbefalingsbrev}} 
+
+\vspace{1.5ex}
+\fontsize{13}{17}\selectfont\textbf{Prosjektkoordinator} ved \textit{\textbf{Sinopec}} ---- AGCC prosjekt\\
+Russland \dates{Aug 2019--Jun 2023}\\
+\fontsize{11.5}{16}\selectfont
+\smaller{Administrerte dokumentasjon for et av verdens største gassprosesseringsprosjekter, i samarbeid med \textbf{\color{cvblue}10+ internasjonale leverandører}}
+
+\smaller{Koordinerte logistikk på tvers av \textbf{\color{cvblue}5+ land} under pandemien, med \textbf{\color{cvblue}95\% leveringspresisjon}}
+
+\headright{Prosjekter\hfill\fontsize{12}{14}\selectfont\textit{Klikk på tittelen for å se kode}}
+\fontsize{12.5}{16.5}\selectfont\href{https://eurodormswap.com/}{\textbf{Europeisk studentbytteplattform}} \textit{// Django - PostgreSQL - JavaScript} \\
+\fontsize{11.5}{16}\selectfont
+\smaller{Bygget en plattform som kobler sammen \textbf{500+ studenter} på tvers av  Europa}\\
+\smaller{Inkluderer sikker meldingsfunksjon og matchingsalgoritme}
+
+\vspace{1.5ex}
+\fontsize{12.5}{16.5}\selectfont\href{https://qianzhao.no/}{\textbf{Personlig porteføljenettsted}} \textit{// Next.js - React - Netlify} \\
+\fontsize{11.5}{16}\selectfont
+\smaller{Responsiv portefølje med kontaktskjema via \textbf{Resend API}}\\
+\smaller{Viser frem \textbf{6+ prosjekter}}
+
+\vspace{1.5ex}
+\fontsize{12.5}{16.5}\selectfont\href{https://github.com/Qian0544/PersonalFinanceTrack}{\textbf{Økonomioppfølgingsapplikasjon}} \textit{// Blazor - .NET - C\#} \\
+\fontsize{11.5}{16}\selectfont
+\smaller{Smart økonomiapp med budsjettering og utgiftskategorisering}\\
+\smaller{Sanntidsvisualisering på tvers av \textbf{10+ kategorier}}
+
+\fontsize{12.5}{16.5}\selectfont\href{https://github.com/Qian0544/DiaryEncryption}{\textbf{Dagbok-krypteringssystem}} \textit{// C - XOR-kryptering - Huffman} \\
+\fontsize{11.5}{16}\selectfont
+\smaller{Implementerte sikker dagbok med \textbf{XOR-kryptering} og \textbf{Huffman-komprimering}}\\
+\smaller{Bruk av \textbf{binærfiloperasjoner i C}}
+
+\headright{Utdanning}
+
+\fontsize{13}{17}\selectfont\textbf{Utvekslingsprogram} \dates{Jul 2025--Des 2025}\\
+\fontsize{12}{16}\selectfont\textit{\textbf{University of Technology Sydney.}} \hfill Australia\\
+\fontsize{11.5}{16}\selectfont
+\smaller{Karaktersnitt: A | Interaktive medier, \textbf{\color{cvblue}.NET}, C-programmering, Bildebehandling}
+
+\vspace{1.5ex}
+\fontsize{13}{17}\selectfont\textbf{Bachelor i Datavitenskap.} \dates{Aug 2023--Jun 2026}\\
+\fontsize{12}{16}\selectfont\textit{\textbf{BI Handelshøyskolen.}} \hfill Norge\\
+\fontsize{11.5}{16}\selectfont
+\smaller{Karaktersnitt: A | \textbf{\color{cvblue}Maskinlæring}, Webutvikling, Databaser, Statistikk med programmering}
+
+\vspace{1.5ex}
+\fontsize{13}{17}\selectfont\textbf{Bachelor i Engelsk.} \dates{Aug 2015--Jun 2019}\\
+\fontsize{12}{16}\selectfont\textit{Sichuan University of Science and Engineering.} \hfill Kina\\
+
+
+
+\end{minipage}
+
+\newpage
+
+% Set proper margins for page 2
+\newgeometry{left=25mm, right=25mm, top=20mm, bottom=20mm}
+
+\fontsize{10}{12}\selectfont  % Match the font size from page 1
+
+\vspace{2ex}
+
+\hypertarget{references}{}
+
+\begin{center}
+{\fontsize{16}{18}\selectfont\color{cvblue}\textsc{Profesjonelle referanser}}
+\end{center}
+
+\vspace{1ex}
+\noindent{\color{cvblue}\hrulefill}
+\vspace{3ex}
+
+\setlength{\parskip}{1.5ex}
+
+% Reference 1
+\noindent\textbf{Professor Emil Aas Stoltenberg}\\
+Førsteamanuensis, BI Handelshøyskolen\\
+Institutt for Datavitenskap\\
+Telefon: +47 970 93 916\\
+E-post: \href{mailto:emil.a.stoltenberg@bi.no}{emil.a.stoltenberg@bi.no}\\
+\textbf{Merknad:} \textit{Emil var min statistikkprofessor i mitt andre semester ved BI. Jeg jobbet deretter som undervisningsassistent for ham i samme kurs, hvoretter han ga meg et sterkt anbefalingsbrev som fremhevet min innsats.}
+
+\vspace{1ex}
+
+
+\noindent\textit{``I løpet av mine fire år som førsteamanuensis ved BI Handelshøyskolen i Oslo har jeg undervist hundrevis av studenter, både på bachelor- og masternivå. Qian Zhao tilhører den øverste prosenten av studenter jeg har møtt i løpet av disse fem årene.''}
+
+\vspace{3ex}
+\noindent{\color{cvblue!30}\hrulefill}
+\vspace{2ex}
+
+
+% Reference 2
+\noindent\textbf{Professor Weiting Yang}\\
+Professor, BI Handelshøyskolen\\
+Institutt for Datavitenskap\\
+Telefon: Tilgjengelig ved forespørsel\\
+E-post: \href{mailto:wei-ting.yang@bi.no}{wei-ting.yang@bi.no}\\
+\textbf{Merknad:} \textit{Jeg jobbet som undervisningsassistent under Weitings veiledning for programmeringskurset ved BI. Etter dette samarbeidet skrev hun et anbefalingsbrev som anerkjente min tilpasningsevne, ansvarsfølelse og sterke samarbeidsevner.}
+
+\vspace{1ex}
+
+\noindent\textit{``I løpet av vårt samarbeid har Qian vist sin tilpasningsevne og ansvarsfølelse. Ved flere anledninger, når akutte situasjoner krevde hennes hjelp—som å tre inn og støtte en annen gruppe—svarte hun raskt og ga betimelig hjelp. På grunn av hennes pålitelighet og vilje til å hjelpe, tror jeg at hun vil fungere godt i et team.''}
+
+\vspace{3ex}
+\noindent{\color{cvblue!30}\hrulefill}
+\vspace{2ex}
+
+% Reference 3
+\noindent\textbf{Rui Wang}\\
+Design Schedule Planning Engineer\\
+Ningbo, Kina\\
+Telefon: +86 188 8202 2927\\
+E-post: \href{mailto:734243842@qq.com}{734243842@qq.com}\\
+\textbf{Merknad:} \textit{Rui var min kollega da jeg jobbet som prosjektkoordinator i AGCC-prosjektet i Russland}
+
+
+
+\vspace{3ex}
+\noindent{\color{cvblue!30}\hrulefill}
+\vspace{2ex}
+
+
+
+
+\vspace{5ex}
+
+\begin{center}
+\fontsize{9}{11}\selectfont
+\textit{Fullstendige anbefalingsbrev og flere referanser tilgjengelig ved forespørsel}
+\end{center}
+
+\restoregeometry  % Restore original margins if needed
+\end{document}
